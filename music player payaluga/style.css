@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0b0c10;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    height: 100vh;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    background-color: #121417;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2ecc71;
+    margin-bottom: 30px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    padding: 12px 0;
+    color: #8a8d91;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sidebar ul li:hover, .sidebar ul li.active {
+    color: #2ecc71;
+}
+
+.sidebar ul li i {
+    margin-right: 15px;
+    width: 20px;
+}
+
+.mini-player {
+    background: #1a1c20;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.album-art {
+    width: 60px;
+    height: 60px;
+    background: #fff;
+    margin: 0 auto 10px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    font-size: 24px;
+}
+
+.track-name { font-weight: bold; font-size: 14px; }
+.artist-name { font-size: 12px; color: #8a8d91; margin-bottom: 10px;}
+
+.controls i { margin: 0 10px; cursor: pointer; }
+.progress-bar input { width: 100%; accent-color: #2ecc71; }
+
+/* Main Content Styling */
+.main-content {
+    padding: 20px 40px;
+    overflow-y: auto;
+}
+
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.top-nav .links span {
+    margin-right: 20px;
+    color: #8a8d91;
+    cursor: pointer;
+}
+
+.search-bar {
+    position: relative;
+    width: 40%;
+}
+
+.search-bar input {
+    width: 100%;
+    background: #1a1c20;
+    border: none;
+    padding: 10px 40px;
+    border-radius: 20px;
+    color: white;
+}
+
+.search-bar i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #8a8d91;
+}
+
+.signin-btn {
+    background: #1a1c20;
+    color: white;
+    border: 1px solid #333;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=1000&q=80');
+    background-size: cover;
+    height: 350px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    margin-bottom: 40px;
+}
+
+.hero h1 { font-size: 42px; margin-bottom: 10px; }
+.hero p { max-width: 500px; color: #ccc; margin-bottom: 20px; }
+
+.btn-primary { background: #2ecc71; border: none; padding: 12px 25px; border-radius: 5px; font-weight: bold; margin-right: 10px; cursor: pointer; }
+.btn-secondary { background: #1a1c20; color: white; border: none; padding: 12px 25px; border-radius: 5px; cursor: pointer; }
+
+/* Releases Grid */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+}
+
+.card {
+    aspect-ratio: 1 / 1;
+    background-size: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+.card-grid .card img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
